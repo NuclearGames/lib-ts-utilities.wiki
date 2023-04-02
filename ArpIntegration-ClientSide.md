@@ -19,3 +19,7 @@
 Для пункта 2 требуется адрес, на котором лежит сервер модуля `Core`. Хотя адрес в реализациях `IncomeDbGateway` и `OutcomeDbGateway` не отличается, но вот различен в связи со средой выполнения (`Prod` или `Test`). Поэтому получение адреса так же возлагаем на абстрактную функцию.
 
 В остальном мы можем сформировать базовый абстрактный сопроцесс, который как раз будет выполнять первые 3 пункта задачи.
+
+---
+
+Возможно для вспомогательного понимания концепции построения следую изучить варинт реализации на [`.NET`](https://github.com/NuclearGames/libs-asp-utilities/wiki/ArpIntegration-ClientSide#%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82%D1%81%D0%BA%D0%B0%D1%8F-%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%BD%D0%B0-arpintegration) + более детально изучить принципы построения [многопроцессного приложения на TS](https://github.com/NuclearGames/lib-ts-multiprocess) и [пример использования](https://github.com/NuclearGames/lib-ts-multiprocess/tree/main/src/__example__).
